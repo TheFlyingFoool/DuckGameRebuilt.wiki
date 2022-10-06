@@ -1,7 +1,7 @@
 # Major Changes
 * Ported Duck Game from XNA to FNA
 * Native Linux compatibility, alongside mod support for most mods
-* Optimized Duck Game by a TON (thank dan)
+* Optimized Duck Game by a TON
   * Collision optimizations with spatial hash mapping
   * Rendering optimizations via a sprite atlas and graphics culling and making some times of graphics things reuse render objects when possible more aggressively
   * Blocks and other things don't update when they shouldn't (via Level.AddUpdateOnce) and the functionality for still like rockets has been adapted to support this
@@ -15,7 +15,7 @@
 * Amount of particles can be changed in rebuilt options (from x0 particles to x8 particles)
 * The arcade remembers the last hat you wore
 * You can favorite hats in the hat selector for faster access
-* More than 8 controllers are supported (Can be changed to 0 for performance if you only use kb)
+* More than 4 controllers are supported (Can be changed to 0 for performance if you only use kb)
 
 ### DG Rebuilt Only
 * Rebuilt users can tell each other apart (Effect be changed in rebuilt options)
@@ -34,7 +34,7 @@
 * Added .isUsingRebuilt to Profile.cs
 * Added [AutoConfigField] saving whatever variable its applied to on exit to a file and setting it on startup
 * Added Level.current.AddUpdateOnce for adding a thing and it only being updated once
-* Added item spawner to PhysicsObject.cs
+* Added .initemspawner to PhysicsObject.cs
 * Added .shouldbeinupdateloop to Thing.cs true by default, set to false if the thing is only doing draw calls or doesn't need to be updated
 * Added a deconstructor for Color.cs and Vec2
 * Added spsupport to Material which should only be true if the shader can also work with the sprite atlas 
