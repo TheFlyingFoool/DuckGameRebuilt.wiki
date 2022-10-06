@@ -1,0 +1,20 @@
+Theoretically we can support all the devices that [FNA supports](https://github.com/FNA-XNA/FNA/wiki/Appendix-D:-MonoGame-Compatibility#platform-compatibility) and all the architectures that [Debian supports](https://wiki.debian.org/SupportedArchitectures).
+
+### List of Architectures
+
+| Arch.    | Base Game           | Steam              |
+|:--------:|:-------------------:|:------------------:|
+| amd64    | :heavy_check_mark:  | :heavy_check_mark: |
+| arm64    | :heavy_check_mark:  | :construction:     |
+| i386     | :heavy_check_mark:  | :x:                |
+| armhf    | :question:          | :question:         |
+
+
+### List of Operating Systems
+
+| Platform | Base Game           | Steam              |
+|:--------:|:-------------------:|:------------------:|
+| Windows  | :heavy_check_mark:  | :heavy_check_mark: |
+| Linux    | :heavy_check_mark:  | :heavy_check_mark: |
+| MacOS    | :question:          | :question:         |
+| *BSD     | :question:          | :question:         |
