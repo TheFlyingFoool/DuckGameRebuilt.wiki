@@ -12,13 +12,20 @@
 ### Client-Side
 * Added a tab for rebuilt specific options
 * Added quick switching in title screen allowing to go instantly to the editor or lobby
-* Amount of particles can be changed in rebuilt options (from x0 particles to x8 particles)
 * The arcade remembers the last hat you wore
 * You can favorite hats in the hat selector for faster access
-* More than 4 controllers are supported (Can be changed to 0 for performance if you only use kb)
+* 8 Controllers are supported
+* Added Level favoriting in the Editor, favoriting a level makes it so whenever you start up the Editor that level is automatically loaded in
 
-### DG Rebuilt Only
-* Rebuilt users can tell each other apart (Effect be changed in rebuilt options)
+### Toggleable/Adjustable features
+* Added Discord Rich Presence, displaying whether or not you're in the arcade, level editor, or in a match
+* Added Camera unfollow making distant ducks not affect the camera when its too big to prevent situations where your duck is 2 pixels tall
+* Added Dubber speed which toggles menu binds from 1-9
+* Added random weather, the amount of particles when snowing/raining can be adjusted
+* Added Mouse Menuing
+* Sprite atlas and Graphics culling can be toggled for debugging
+* Global particle multiplier can be adjusted
+* Rebuilt users can tell each other apart
 
 # Bug Fixes
 * Lan Bug Where it would be unable to find another lan lobby if steam isn't open
@@ -35,6 +42,7 @@
 * Added [AutoConfigField] saving whatever variable its applied to on exit to a file and setting it on startup
 * Added Level.current.AddUpdateOnce for adding a thing and it only being updated once
 * Added .initemspawner to PhysicsObject.cs
+* Added .shouldbegraphicculled to Thing.cs true by default, set to false if the thing is being culled too early or graphical glitches occur with it
 * Added .shouldbeinupdateloop to Thing.cs true by default, set to false if the thing is only doing draw calls or doesn't need to be updated
 * Added a deconstructor for Color.cs and Vec2
 * Added spsupport to Material which should only be true if the shader can also work with the sprite atlas 
