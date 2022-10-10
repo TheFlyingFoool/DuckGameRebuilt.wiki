@@ -16,5 +16,10 @@ Theoretically we can support all the devices that [FNA supports](https://github.
 |:--------:|:-------------------:|:------------------:|
 | Windows  | :heavy_check_mark:  | :heavy_check_mark: |
 | Linux    | :heavy_check_mark:  | :heavy_check_mark: |
-| MacOS    | :question:          | :question:         |
+| MacOS    | :construction:      | :question:         |
 | *BSD     | :question:          | :question:         |
+
+### Tested Special Devices
+| Device   | Base Game           | Steam              |
+|:--------:|:-------------------:|:------------------:|
+| Pinephone| :heavy_check_mark:  | :x:                |
