@@ -18,6 +18,7 @@
 * Added Level favoriting in the Editor, favoriting a level makes it so whenever you start up the Editor that level is automatically loaded in
 
 ### Toggleable/Adjustable features
+*  Added startup option "-startinlobby" to start in lobby
 * Added Discord Rich Presence, displaying whether or not you're in the arcade, level editor, or in a match
 * Added Camera unfollow making distant ducks not affect the camera when its too big to prevent situations where your duck is 2 pixels tall
 * Added Dubber speed which toggles menu binds from 1-9
