@@ -2,6 +2,8 @@ The AdvancedConfig system allows, as the name suggestions, advanced configuratio
 
 To access these settings, use the `advancedconfig` console command to open the config folder, or if you're on an older DGR version, locate them manually in the Documents/DuckGame/Data/Advanced folder
 
+These options can be ReLoaded at anytime during the game by pressing F5
+
 ## NameDisplay
 The current default configuration for NameDisplay is
 ```json
