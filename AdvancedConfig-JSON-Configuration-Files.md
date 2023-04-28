@@ -1,4 +1,4 @@
-The AdvancedConfig system allows, as the name suggestions, advanced configuration of certain aspects of the game that didn't fit as vanilla DG option menus.
+The AdvancedConfig system allows advanced configuration of certain aspects of the game that didn't fit as vanilla DG option menus.
 
 To access these settings, use the `advancedconfig` console command to open the config folder, or if you're on an older DGR version, locate them manually in the Documents/DuckGame/Data/Advanced folder
 
