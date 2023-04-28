@@ -1,8 +1,8 @@
 The AdvancedConfig system allows advanced configuration of certain aspects of the game that didn't fit as vanilla DG option menus.
 
-To access these settings, use the `advancedconfig` console command to open the config folder, or if you're on an older DGR version, locate them manually in the Documents/DuckGame/Data/Advanced folder
+To access these settings, use the `advancedconfig` console command to open the config folder, or if you're on an older DGR version, locate them manually in the `Documents/DuckGame/Data/Advanced` folder
 
-These options can be ReLoaded at anytime during the game by pressing F5
+These options can be reloaded at anytime during the game by pressing F5
 
 ## NameDisplay
 The current default configuration for NameDisplay is
