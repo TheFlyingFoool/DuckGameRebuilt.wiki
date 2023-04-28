@@ -16,7 +16,7 @@ The current default configuration for NameDisplay is
   "RemoveDeadPlayers": 2,
   "XOffset": 0.0,
   "YOffset": 0.0,
-  "ShowScores": 0
+  "ShowScores": 1
 }
 ```
 The value limits for each and their explanation:
