@@ -20,15 +20,20 @@
 * Added Level favoriting in the Editor. The favorited level will automatically load when you launch the editor.
 
 ### Toggleable/Adjustable features
-* Added startup option `-startinlobby` to start in lobby
+* Added setting that allows to choose in what level the game should start up in (Title screen/Editor/Arcade/Lobby)
 * Added Discord Rich Presence, which displays whether you're in the arcade, level editor, or in a match.
 * Added Camera unfollow, which makes distant ducks not affect the camera when it's too zoomed out.
 * Added "Dubber Speed", which makes menu options selectable using keyboard numbers 1-9.
 * Added random weather, a purely cosmetic change that will give occasionally give some maps rain or snow. The amount of particles when snowing/raining can be adjusted in Rebuilt options.
+* Added Pre-load levels which allows custom levels to be loaded on game startup preventing freezing when selecting them online
+* Added Name tags which show the player names at the start of every round to locate each other easily
+* Added GUI Name Display configurable to show current score or which players are dead
+* Added Online Physics setting to allow for physics to be consistent with multiplayer when playtesting levels
 * The mouse can now be used in menus.
 * Sprite atlas and Graphics culling can be toggled for debugging purposes.
 * Global particle multiplier can be adjusted.
 * Rebuilt users can tell each other apart through heart icon indicators.
+
 
 # Bug Fixes
 * Fixed LAN bug where the game could not find another LAN lobby if steam isn't open.
@@ -39,6 +44,10 @@
 * The player will now automatically respawn in the arcade, title screen, and rock throw if they are killed to prevent a softlock.
 * Fixed exploit where windows could be made to spawn too many particles.
 * Fixed exploit to prevent DuctTape taping itself.
+* Fixed TV SFX not syncing online
+* Fixed deleting a profile while having it selected crashing
+* Fixed Purple Block items spawning on the wrong place
+* Fixed uncountable exploits to crash other clients with
 
 # Modding
 * Added `.isUsingRebuilt` to Profile.cs
@@ -49,6 +58,8 @@
 * Added `.shouldbeinupdateloop` to Thing.cs true by default, set to false if the thing is only doing draw calls or doesn't need to be updated
 * Added a deconstructor for `Color.cs` and `Vec2`
 * Added `spsupport` to Material which should only be true if the shader can also work with the sprite atlas 
+* Implemented `NoPreloadAssets` parameter in mod.conf to prevent the game from loading unnecesary assets located in the content folder
+* Implemented `NoRecompilation` parameter in mod.conf to prevent DGR from recompiling the mod to FNA, if you're using this you'll have to compile the mod directly to FNA and it will make it DGR exclusive. You'll most likely want to use this for quickly debugging without the need of recompilation
 ### Dev Console
 * Implemented better number and vec2 parsing allowing for math to be executed
 * Added clear command to clear the devconsole
