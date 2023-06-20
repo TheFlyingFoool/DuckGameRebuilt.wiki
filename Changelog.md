@@ -47,7 +47,7 @@
 * Fixed TV SFX not syncing online
 * Fixed deleting a profile while having it selected crashing
 * Fixed Purple Block items spawning on the wrong place
-* Fixed uncountable exploits to crash other clients with
+* Fixed uncountable crash exploits 
 
 # Modding
 * Added `.isUsingRebuilt` to Profile.cs
