@@ -9,7 +9,7 @@ Launch arguments in DG begin with either a `-` or a `+`. Arguments using `-` sim
 A list of every launch argument in DGR, and its category:
 | Category | Launch Arg | Description |
 | --- | --- | --- |
-| User | `+controllercount` | Set the limit of concurrent controllers to the given value. Default is 4 |
+| User | `+controllercount` | Set the limit of concurrent controllers to the given value. Default is 8 |
 | User | `+editortest` | Starts the game in the editor, and loads the level based on the given name |
 | User | `-alternateSaveLocation` | Uses the pre-1.5 save data location |
 | User | `-command` | Runs the given value as a command. No spaces. |
