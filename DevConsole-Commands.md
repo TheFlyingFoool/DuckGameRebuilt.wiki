@@ -1,128 +1,323 @@
-# Rebuilt commands
+# Duck Game DevConsole Commands
+This is a list of most of the DUCK HACK (DevConsole) commands. Both vanilla commands and DGR-exclusive commands are listed here, sorted by importance/usefulness.
 
-## Firebreak commands
+This list excludes commands that do nothing or do something useless.
 
-This list is incomplete.
+## DGR-Exclusive
+### bind
+Binds a command to a hotkey to be executed when pressed
 
-### Debug
+Parameters:
+* action
+  * add \<hotkey> \<command>
+    * Adds the keybind to run \<command> when \<hotkey> is pressed
+  * remove \<index>
+    * Removes the keybind who's index is \<index>. Find the indexes from the `bind list` subcommand
+  * list
+    * Lists out all the currently active keybinds, their indexes, and their command
 
-`debug`
+### exit
+Exits the game
 
-Command Description: "If this command still exists after release im gonna eat my shoes"
+### clear
+Clears the console's text
 
-This command counts to 999 and prints out the counting process in the console. It does not print to new lines while incrementing, but the same line it started on.
+Parameters:
+* [Optional] verbose
+  * (true|false) - Whether or not to say that the console was cleared
 
-### Bind
+### checkcheats
+Checks if you qualify as a cheater for the developer console
 
-`bind <action> <hotkey> <command>`
+### res
+Modifies the game window's resolution and ScreenMode
 
-Added by Firebreak, `bind` can bind a hotkey to a command, something that more sophisticated """hacked""" client mods often make use of.
+Parameters:
+* width
+* height
+* screenmode
+  * 1: Windowed
+  * 2: Fullscreen
+  * 3: Borderless
+  * 4: Max
 
-Usage:
+### windowtoggle
+Toggles windowed mode
 
-`<action>` can be `add`, `remove`, or `list`. `add` will treat the rest of the command as adding a new bind.
+### config
+Get or Modify config fields from the console
 
-For example: `bind add j give player1 shotgun -i` will run the command `give player1 shotgun -i` when the key J is pressed.
+Parameters:
+* fieldId
+  * The ID of the AutoConfig field
+* [Optional] serializedValue
+  * If set, then changes the value of the specified field to the \<serializedValue>
+  * If ignored, shows the value of the specified field
 
-`bind list` will show the index, which starts at 0.
+### skipmap
+Skips the current map
 
-`bind remove <index position>` will remove a bind from the index. Ex: `bind remove 0' will remove the first command in the index.
+### search
+Displays a list of all open Duck Game lobbies in the console, as well as the steam ID for the host of each lobby
 
-## Dan testing commands
+### steamjoin
+Tries to join an online game hosted by the provided steam ID
 
-A lot of these commands may be removed later. As the name implies, they are testing commands, and by no means permanent. I'm going to document them anyways because I am bored and someone might find this useful.
+Parameters:
+* id
+  * The steam ID of the lobby
 
-### Search
+### rep
+Repeat a command multiple times
 
-`search`
+Parameters:
+* times
+  * The amount of times the command runs
+* command
 
-Displays a list of all open Duck Game lobbies in the console, as well as the steam ID for the host of each lobby.
+### for
+Like the [rep] command but allows you to declare a variable that'll be replaced with the current execution cycle
 
-### Steamjoin
+Parameters:
+* variableName
+  * The string of text that will be replaced into the execution cycle. I recommend making it unique like `$var` or something so it doesnt eat your other text
+* times
+  * The amount of times the command runs
+* command
 
-`steamjoin <steam ID>`
+### crash
+Crashes your game
 
-Tries to join a game hosted by the provided steam ID.
+### lanjoin
+Tries to join a LAN game hosted by the provided steam ID
 
-### Lanjoin
+Parameters:
+* id
+  * The steam ID of the lobby
 
-`lanjoin <steam ID>`
+### graphiccull
+Toggles the Graphics Culling optimization
 
-Tries to join a LAN game hosted by the provided steam ID.
+### help
+Gives general help about every command
 
-### Res
+Parameters:
+* [Optional] includeDescriptions
+  * (true|false) - Whether or not to include the description for the command
+* [Optional] verboseParameters
+  * (true|false) - Whether or not to show the Type of the parameters, which helps in knowing what kind of value should be used
 
-`res <width> <height> <ScreenMode>`
+Parameters:
+* duck
+  * The name of the player to kill
 
-Changes the resolution and ScreenMode of the game.
+### advancedconfig
+Opens the AdvancedConfig folder
 
-The different values for ScreenMode are defined in the enum with the same name.
-```
-public enum ScreenMode
-    {
-        Windowed, 1
-        Fullscreen, 2
-        Borderless, 3
-        Max, 4
-    }
-```
-Ex: `res 1920 1080 1` would make the game windowed and change the resolution to 1920x1080.
+### echo
+Repeats the given input in the console
 
-### Windowtoggle
+Parameters:
+* argument
+  * The text to repeat (doesn't execute commands)
 
-`windowtoggle`
+### dodraw
+Toggle the activity of a Drawing Context from it's ID.
 
-Toggles windowed mode.
+Parameters:
+* id
+  * The ID of the drawing context, or if none is specified for the method, the name of the method
 
-### Windowpos
+### windowpos
+Changes the position of the Duck Game window on your screen
 
-`windowpos <x> <y>`
+Parameters:
+* x
+* y
 
-Changes the position of the Duck Game window on your screen.
-
-### Tilescreen | DO NOT RUN THIS COMMAND
-
-DO NOT RUN THIS COMMAND
-DO NOT RUN THIS COMMAND
-DO NOT RUN THIS COMMAND
-
-`tilescreen`
-
-Tilescreen will open as many Duck Game windows as possible to fill your monitor. It launches Duck Game windows with a resolution of 320x180, and spaces them exactly to where no Duck Game window overlaps with another. If you, for example, have a 1080p monitor with a resolution of 1920x1080, 36 Duck Games will launch to fill your screen. If you are like me and have an Ultrawide monitor with a resolution of 3840x1600, 106 Duck Games will open and bring your computer to its knees. This command was added just for fun by Dan, for Dan. Do not use it without understanding the suffering that launching dozens of Duck Game instances will place on your hardware.
-
-### Rlevel
-
-`rlevel`
-
-Debugging command that prints out the number of random level "chunks" you have in your files, as well as their file paths. This command is useful if you are seeing different random maps from other players, as having too few or too many random level layouts can affect what you get for random pyramid levels.
-
-### Random
-
-`random`
-
-Prints out a random value. Unfortunately, the value is always the exact same, as `random` uses the same seed of "42069" every time.
+### rlevel
+Debugging command that prints out the number of random level "chunks" you have in your files, as well as their file paths
 
 ### testdg
+Debugging command that launches another instance of Duck Game that will automatically try to connect to your LAN game. Your original instance needs to be hosting a LAN game for the new instance to join, though. Otherwise the new instance gets stuck trying to join a lobby that does not exist
 
-`testdg`
+### savegraphic
+Debugging command that prints out what sprites were not in the sprite atlas
 
-A useful debugging command that launches another instance of Duck Game that will automatically try to connect to your LAN game. Your original instance needs to be hosting a LAN game for the new instance to join, though. Otherwise the new instance gets stuck trying to join a lobby that does not exist.
+### filter
+Filters the DevConsole's lines based on their section(s)
 
-### Dr
+Parameters:
+* filter
+  * The name of the DCSection (the colored bit behind every command) to filter by
+  * Can aggregate filters with `|` as a separator
 
-`dr`
+## Vanilla
 
-A debugging command that sets applicable controllers' light bars to Magenta.
+### give
+Gives the specified player a specified item
 
-### Savegraphic
+Parameters:
+* Player
+  * The name or profile-index of the person to give the item to
+* Item
+  * The code name of the item to give. This can be anything a duck can hold
+* [Optional] Arguments
+  * `i` - If the item is a gun, makes it infinite
+  * `h` - If the item is a gun, equips it in a holster
+  * `ph` - If the item is a gun, equips it in a powered holster
+  * `e` - If the item is a piece of equipment, equips it
+  * NOTE: These arguments can be used together in DGR, but not in vanilla
 
-`savegraphic`
+### spawn
+Spawns a Thing at the given position
 
-A debugging command that prints out what sprites were not in the sprite atlas.
+Parameters:
+* x
+* y
+* thing
+  * The code name for the thing to spawn. Can be anything from items to blocks
 
-### Dantest
+### close
+Closes the console
 
-`dantest`
+### console
+Configures some things about the console
 
-The code for this command is commented out, so the command does not do anything.
+Parameters:
+* subcommand
+  * width \<new width>
+  * height \<new height>
+  * scale \<new scale>
+  * font
+    * size \<new font size>
+    * \<new font name>
+    * clear
 
+### team
+Sets the team of the specified player
+
+Parameters:
+* Player
+  * The name or profile-index of the player
+* TeamName
+  * The name of the hat of the team
+
+### call
+Executes a method of the Duck.cs class on the specified player
+
+Parameters:
+* Player
+  * The name or profile-index of the player
+* MethodName
+* [Optional] MethodArguments
+
+### set
+Sets the value of a field or property of the Duck.cs class on the specified player
+
+Parameters:
+* Player
+  * The name or profile-index of the player
+* FieldName
+* NewValue
+
+### xpskip
+Gives you a Voodoo Vincent furniture item, which skips the XP thing if placed in your room
+
+### kill
+Kills a player
+
+Parameters:
+* Player
+  * The player name or profile-index of the player to kill
+
+
+### fps
+Displays your current Frames Per Second for Duck Game
+
+### level
+Changes the current level
+
+Parameters:
+* level
+  * The name of the level to change to
+
+### eight
+Fills all empty profile slots with a player
+
+### savedir
+Opens the save directory in your file explorer
+
+### userdir
+Opens the save directory in your file explorer
+
+### copy
+Copies the console's last 750 lines of output to your clipboard
+
+### mem
+Prints Duck Game's current memory usage
+
+### localid
+Prints your local Duck Game build ID
+
+### modhash
+Prints your mod hash
+
+### steamid
+Prints your Steam ID
+
+### constantsync
+Toggles constant sync
+
+### fancymode
+Toggles fancy mode. You spawn with FancyShoes every round
+
+### wagnus
+Toggles guides in editor for Wagnus teleport ranges
+
+### qwopmode
+Toggles QWOP mode, similar to the modifier of the same name
+
+### shieldmode
+Toggles shield mode. You now have health in Duck Game
+
+### randomedit
+Toggles the random level editor in the editor
+
+### toggle
+Toggles whether or not a layer is visible. Some options include 'game', 'background', 'blocks' and 'parallax'
+
+Parameters:
+* layer
+  * The name of the layer to toggle
+
+### johnnygrey
+Gives you a cool hat
+
+### showorigin
+Visualizes the center-point of the current map
+
+### showcollision
+Visualizes the hitboxes of things in the level
+
+### showbounds
+Visualizes the outer bounds of the current map
+
+### clearmainprofile
+Wipes your main Duck Game profile of all data
+
+### poweruser
+Makes the current profile a "Power User", which gives you access to a new set of items in the editor
+
+### oldangles
+Toggles whether or not angling works as it did before 1.5 or not
+
+### sing
+Plays a music track
+
+Parameters:
+* song
+  * The name of the music file in the game
+
+### downpour
+Makes it rain random things from the sky
