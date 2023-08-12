@@ -30,7 +30,7 @@ A list of every launch argument in DGR, and its category:
 | User | `-startineditor` | Starts the game in the editor |
 | User | `-startinlobby` | Starts in the lobby instead of the title screen |
 | User | `-unlockall` | Unlocks all hats, modifiers, furnitures, and arcade machines (buggy) |
-| User | `-useRPC` | Enables Discord Rich Presence |
+| User | `-noRPC` | Disables Discord Rich Presence |
 | User | `-windowedFullscreen` | Makes the game window Borderless Fullscreen |
 | Debug | `-altaudio` | Alternative audio mode incase defaults don't work |
 | Debug | `-cloudnoload` | Prevents the cloud from downloading files to DG |
