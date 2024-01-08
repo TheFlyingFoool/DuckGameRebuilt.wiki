@@ -4,4 +4,6 @@
 
 ## Playing
 * Make sure Steam is running
-* Run the game with `mono <dg path>`, where `<dg path>` is the path to `DuckGame.exe` in the extracted folder
+* Run the game with `./DuckGame.sh` from within the extracted folder
+
+If you get `bash: ./DuckGame.sh: Permission denied`, run `chmod +x DuckGame.sh`
