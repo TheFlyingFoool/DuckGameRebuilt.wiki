@@ -15,3 +15,5 @@ Steam still thinks that Duck Game is a windows-only game that needs to be run th
 - Now set your steam launch arguments for Duck Game to the path to UseMonoNotProton (in quotes) with %command% at the end like so (with your path instead though)
 
 ![image](https://github.com/user-attachments/assets/ffacf36f-682c-4ebd-b5a2-4382e0873f2d)
+
+Thanks to @malsententia for figuring this out!
