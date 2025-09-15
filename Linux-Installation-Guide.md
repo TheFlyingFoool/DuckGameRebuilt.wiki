@@ -1,5 +1,5 @@
 🚫 **DO NOT USE THE STEAM WORKSHOP MOD ON LINUX!**  
-You dont need the mod to join DGR-only lobbies follow the steps below to install DGR. (DGR isnt a normal mod it's a full client replacement. the workshop mod is simply an installer)
+You dont need the mod to join DGR-only lobbies. Follow the steps below to install DGR. (DGR isnt a normal mod it's a full client replacement. the workshop mod is simply an installer)
 
 ## Installation
 1. Install the `mono-complete` package (if you experience issues with the system package please follow the [monoproject guide](https://www.mono-project.com/download/stable/#download-lin))
