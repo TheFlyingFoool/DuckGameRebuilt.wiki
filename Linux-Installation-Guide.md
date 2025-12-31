@@ -21,6 +21,7 @@ If you are missing your arcade progress and room data you may need to copy it fr
 
 ## (Optional, Advanced) Fixing the Steam Overlay and Steam Launch feature
 Steam still thinks that Duck Game is a windows-only game that needs to be run through proton on linux. To get it to launch Duck Game natively will take a bit of a workaround.
+- Make sure you have already installed Duck Game from Steam, this will not work otherwise.
 - Go to your steam Duck Game folder and delete the contents. Copy the contents of DGR in place of it.
 - Set your steam launch arguments for Duck Game to `"$HOME/.steam/steam/steamapps/common/Duck Game/DuckGame.sh" # %command%` (or wherever your Duck Game install is)
 <img width="606" height="124" alt="image" src="https://github.com/user-attachments/assets/6c3dcc26-ca6e-4d02-8119-aa7eaf00dcee" />
