@@ -17,7 +17,7 @@ If nothing happens you may need to mark it as executable like this. If you get `
 
 ## Where is my save data? (custom levels/hats too)
 On native linux your save data is stored in `~/.config/DuckGame` as opposed to the AppData or Documents folders on windows.  
-If you are missing your arcade progress and room data you may need to copy it from your proton duck game (if you loaded your progress there) which should be stored in `~/.steam/steam/steamapps/compatdata/312530/pfx/drive_c/users/steamuser/AppData/Roaming/DuckGame`
+If you are missing your arcade progress and room data you may need to copy it from your proton duck game. If you loaded your progress from within proton already, **copy it from** `~/.steam/steam/steamapps/compatdata/312530/pfx/drive_c/users/steamuser/AppData/Roaming/DuckGame` **to** `~/.config/DuckGame` (may need to adjust if you're steam is installed elsewhere)
 
 ## (Optional, Advanced) Fixing the Steam Overlay and Steam Launch feature
 Steam still thinks that Duck Game is a windows-only game that needs to be run through proton on linux. To get it to launch Duck Game natively will take a bit of a workaround.
