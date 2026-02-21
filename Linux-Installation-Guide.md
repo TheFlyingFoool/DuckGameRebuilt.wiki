@@ -5,6 +5,9 @@ You dont need the mod to join DGR-only lobbies. Follow the steps below to instal
 1. Install the `mono-complete` package (if you experience issues with the system package please follow the [monoproject guide](https://www.mono-project.com/download/stable/#download-lin))
 2. Download the [latest version of DGR](https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/latest) and extract the ZIP file to any user-owned location. (such as Documents)
 
+> [!NOTE]
+> NixOS users refer to [this repo](https://github.com/klof44/DuckGameRebuilt-Nix) for now
+
 ## Playing
 * Make sure Steam is running
 * Go to the folder where you extracted DGR
