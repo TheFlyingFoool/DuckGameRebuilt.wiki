@@ -1,5 +1,7 @@
 # Intro
-Duck Game mods have a special `mod.conf` file, which contains some information that DG reads before trying to load your mod, which can change how DG loads your mod, or how it loads some aspects of it. This file will 
+Duck Game mods have a special `mod.conf` file, which contains some information that DG reads before trying to load your mod, which can change how DG loads your mod, or how it loads some aspects of it. 
+> [!TIP]
+> For a general modding tutorial [Duck Game modding guide by Michael Palmos](https://toqoz.fyi/duck-game-mods.html) is a good place to start for newcomers, and is still largely relevant today. 
 
 # Everything in your face all at once
 
