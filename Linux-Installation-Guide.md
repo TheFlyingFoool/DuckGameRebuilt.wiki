@@ -6,7 +6,7 @@ You dont need the mod to join DGR-only lobbies. Follow the steps below to instal
 2. Download the [latest version of DGR](https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/latest) and extract the ZIP file to any user-owned location. (such as Documents)
 
 > [!NOTE]
-> NixOS users refer to [this repo](https://github.com/klof44/DuckGameRebuilt-Nix) for now
+> NixOS users refer to [this repo](https://github.com/klof44/DuckGameRebuilt-Nix)
 
 ## Playing
 * Make sure Steam is running
@@ -18,11 +18,14 @@ You dont need the mod to join DGR-only lobbies. Follow the steps below to instal
 
 If nothing happens you may need to mark it as executable like this. If you get `bash: ./DuckGame.sh: Permission denied` or nothing happens, run `chmod +x DuckGame.sh` to mark it as executable and then try again. (to easily open a terminal from the file explorer you can right click in the folder and do "Open in Terminal")
 
+>[!WARNING]
+>**You must launch the game this way every time unless you follow [Fixing Steam Launch and Steam Overlay](#(optional)-fixing-steam-launch-and-steam-overlay)**
+
 ## Where is my save data? (custom levels/hats too)
 On native linux your save data is stored in `~/.config/DuckGame` as opposed to the AppData or Documents folders on windows.  
 If you are missing your arcade progress and room data you may need to copy it from your proton duck game. If you loaded your progress from within proton already, **copy it from** `~/.steam/steam/steamapps/compatdata/312530/pfx/drive_c/users/steamuser/AppData/Roaming/DuckGame` **to** `~/.config/DuckGame` (may need to adjust if you're steam is installed elsewhere)
 
-## (Optional, Advanced) Fixing the Steam Overlay and Steam Launch feature
+## (Optional) Fixing Steam Launch and Steam Overlay
 Steam still thinks that Duck Game is a windows-only game that needs to be run through proton on linux. To get it to launch Duck Game natively will take a bit of a workaround.
 - Make sure you have already installed Duck Game from Steam, this will not work otherwise.
 - Go to your steam Duck Game folder and delete the contents. Copy the contents of DGR in place of it.
