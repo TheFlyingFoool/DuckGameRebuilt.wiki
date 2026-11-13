@@ -1,14 +1,11 @@
 🚫 **DO NOT USE THE STEAM WORKSHOP MOD ON LINUX!**  
 You dont need the mod to join DGR-only lobbies. Follow the steps below to install DGR. (DGR isnt a normal mod it's a full client replacement. the workshop mod is simply an installer)
 
-## Installation
+## Installation (Method 1)
 1. Install the `mono-complete` package (if you experience issues with the system package please follow the [monoproject guide](https://www.mono-project.com/download/stable/#download-lin))
 2. Download the [latest version of DGR](https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/latest) and extract the ZIP file to any user-owned location. (such as Documents)
 
-> [!NOTE]
-> NixOS users refer to [this repo](https://github.com/klof44/DuckGameRebuilt-Nix)
-
-## Playing
+### Playing
 * Make sure Steam is running
 * Go to the folder where you extracted DGR
 * The game launcher is DuckGame.sh. You can run it in 3 ways:
@@ -20,6 +17,17 @@ If nothing happens you may need to mark it as executable like this. If you get `
 
 >[!WARNING]
 >**You must launch the game this way every time unless you follow [Fixing Steam Launch and Steam Overlay](#(optional)-fixing-steam-launch-and-steam-overlay)**
+
+## AppImage Installation (Method 2)
+1. Download the [latest AppImage](https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/latest/download/DuckGameRebuilt.AppImage)
+>[!TIP]
+>Use an AppImage manager such as [Gear Lever](https://github.com/mijorus/gearlever) for automatic updates
+2. Run and play!
+>[!NOTE]
+>Add the AppImage as a non-steam game to use the Steam Overlay
+
+## NixOS
+Refer to [this repo](https://github.com/klof44/DuckGameRebuilt-Nix)
 
 ## Where is my save data? (custom levels/hats too)
 On native linux your save data is stored in `~/.config/DuckGame` as opposed to the AppData or Documents folders on windows.  
