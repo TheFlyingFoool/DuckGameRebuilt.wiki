@@ -1,8 +1,17 @@
-🚫 **DO NOT USE THE STEAM WORKSHOP MOD ON LINUX!**  
+🚫 **DO NOT USE THE STEAM WORKSHOP MOD ON LINUX!** 🚫  
 You dont need the mod to join DGR-only lobbies. Follow the steps below to install DGR. (DGR isnt a normal mod it's a full client replacement. the workshop mod is simply an installer)
 
-## Installation (Method 1)
-1. Install the `mono-complete` package (if you experience issues with the system package please follow the [monoproject guide](https://www.mono-project.com/download/stable/#download-lin))
+# Linux Installation Methods
+| Installation Method  | Recommended for |
+| ------------- | ------------- |
+| [Using OS Mono](#installation-os-mono) | Modders and developers |
+| [Appimage](#appimage-installation) | Steam Deck or other distributions without SLD3 |
+| [NixOS](#nixos) | NixOS users |
+
+Be sure to read the [Linux FAQ](#linux-faq) after installing
+
+## Installation (OS Mono)
+1. Install the `mono-complete` package (if you experience issues with the system package please follow the [monoproject guide](https://www.mono-project.com/download/stable/#download-link))
 2. Download the [latest version of DGR](https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/latest) and extract the ZIP file to any user-owned location. (such as Documents)
 
 ### Playing
@@ -18,7 +27,7 @@ If nothing happens you may need to mark it as executable like this. If you get `
 >[!WARNING]
 >**You must launch the game this way every time unless you follow [Fixing Steam Launch and Steam Overlay](#(optional)-fixing-steam-launch-and-steam-overlay)**
 
-## AppImage Installation (Method 2)
+## AppImage Installation
 1. Download the [latest AppImage](https://github.com/TheFlyingFoool/DuckGameRebuilt/releases/latest/download/DuckGameRebuilt.AppImage)
 >[!TIP]
 >Use an AppImage manager such as [Gear Lever](https://github.com/mijorus/gearlever) for automatic updates
@@ -28,7 +37,9 @@ If nothing happens you may need to mark it as executable like this. If you get `
 
 ## NixOS
 Refer to [this repo](https://github.com/klof44/DuckGameRebuilt-Nix)
-
+  
+# Linux FAQ
+  
 ## Where is my save data? (custom levels/hats too)
 On native linux your save data is stored in `~/.config/DuckGame` as opposed to the AppData or Documents folders on windows.  
 If you are missing your arcade progress and room data you may need to copy it from your proton duck game. If you loaded your progress from within proton already, **copy it from** `~/.steam/steam/steamapps/compatdata/312530/pfx/drive_c/users/steamuser/AppData/Roaming/DuckGame` **to** `~/.config/DuckGame` (may need to adjust if you're steam is installed elsewhere)
