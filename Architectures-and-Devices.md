@@ -5,10 +5,11 @@ Theoretically we can support all the devices that [FNA supports](https://github.
 | Arch.    | Base Game           | Steam              |
 |:--------:|:-------------------:|:------------------:|
 | amd64    | :heavy_check_mark:  | :heavy_check_mark: |
-| arm64    | :heavy_check_mark:  | :construction:     |
+| arm64    | :heavy_check_mark:  | :construction:  *  |
 | i386     | :heavy_check_mark:  | :x:                |
 | armhf    | :question:          | :question:         |
 
+\* would be possible under steam arm64 beta and updated steam libraries.
 
 ### List of Operating Systems
 
@@ -29,5 +30,6 @@ Theoretically we can support all the devices that [FNA supports](https://github.
 - Any xbox gamepad
 - Sony Dualshock 3
 - Sony Dualshock 4
+- Sony Dualsense
 - Nintendo 64 (via Mayflash Adapter)
 - Nintendo Wii Remote (via bluetooth on linux) (no accessories)
